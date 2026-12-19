@@ -14,7 +14,7 @@
 
 <img src="./assets/h-about.svg" width="100%" alt="A little about me"/>
 
-
+js'''
 const poojya = {
   role:     "CS undergrad · final year",
   building: ["agentic AI systems", "full-stack AI projects"],
@@ -22,7 +22,7 @@ const poojya = {
   loves:    ["frontend", "human-centred design", "UX"],
   motto:    "Somewhere between logic and imagination.",
 };
-
+'''
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
