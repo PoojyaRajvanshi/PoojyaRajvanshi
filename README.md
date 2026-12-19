@@ -14,7 +14,7 @@
 
 <img src="./assets/h-about.svg" width="100%" alt="A little about me"/>
 
-```js
+
 const poojya = {
   role:     "CS undergrad · final year",
   building: ["agentic AI systems", "full-stack AI projects"],
@@ -22,7 +22,7 @@ const poojya = {
   loves:    ["frontend", "human-centred design", "UX"],
   motto:    "Somewhere between logic and imagination.",
 };
-```
+
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -69,7 +69,7 @@ Visual storytelling, thoughtful interfaces, meaningful UX.
 <tr>
 <td width="50%" valign="top">
 
-**🧠 CogniVise**
+**🧠 Miora**
 AI journaling & emotion analysis, with an in-app assistant (Solvia).
 
 </td>
@@ -89,7 +89,7 @@ ML bug-risk predictor built from Git history.
 </td>
 <td valign="top">
 
-**⛰️ Rockfall Prediction**
+**⛰️ RockShield**
 AI-based rockfall prediction & alert system for open-pit mines.
 
 </td>
@@ -103,8 +103,6 @@ AI-based rockfall prediction & alert system for open-pit mines.
 <div align="center">
 
 <img src="./assets/contribution-garden.svg" width="100%" alt="Poojya's botanical contribution garden"/>
-
-<sub>🌱 sprout · 🌿 plant · 🌷 bud · 🌸 flower · 🪷 lotus &nbsp;|&nbsp; a little light wanders through the garden · updated every midnight IST</sub>
 
 </div>
 
