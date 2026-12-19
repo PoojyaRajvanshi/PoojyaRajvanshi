@@ -14,46 +14,51 @@
 
 <img src="./assets/h-about.svg" width="100%" alt="A little about me"/>
 
-js'''
-const poojya = {
-  role:     "CS undergrad · final year",
-  building: ["agentic AI systems", "full-stack AI projects"],
-  learning: ["GenAI", "NLP", "system design", "DSA"],
-  loves:    ["frontend", "human-centred design", "UX"],
-  motto:    "Somewhere between logic and imagination.",
-};
-'''
+<div align="center">
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+### 🪷 Hello, I'm **Poojya**
+*a CS undergrad building where logic meets imagination*
 
-<img src="./assets/h-universe.svg" width="100%" alt="My little universe"/>
+</div>
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="55%" valign="top">
 
-### ⌘ Development
-Building interfaces and turning ideas into working experiences.
+I like turning ideas into things people can actually use: **clean interfaces**, **thoughtful UX** and a little **AI magic** underneath.
+
+When I'm not coding, I'm usually sketching layouts, tweaking palettes or going down a rabbit hole on how machines learn.
+
+**> Growing in** &nbsp;Frontend · GenAI · ML · NLP <br>
+**> Obsessed with** &nbsp;Human-centred design & UX <br>
+**> Best at** &nbsp;Creative problem-solving <br>
+**> Currently** &nbsp;Building agentic & full-stack AI projects <br>
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="45%" valign="top">
 
-### ◈ Artificial Intelligence
-Machine learning, NLP and generative AI.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### ✿ Design
-Visual storytelling, thoughtful interfaces, meaningful UX.
+```js
+const poojya = {
+  role:    "CS undergrad · final year",
+  mode:    "curious",
+  stack:   ["Python", "Java", "JS"],
+  focus:   ["GenAI", "UX", "frontend"],
+  loves:   ["lotus ponds", "neon", "clean UI"],
+  status:  "growing 🌱",
+};
+```
 
 </td>
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<div align="center">
 
-<img src="./assets/h-toolkit.svg" width="100%" alt="My creative toolkit"/>
+<img src="https://img.shields.io/badge/Open_to-Internships_&_Roles-0A3323?style=for-the-badge&labelColor=0A3323&color=CAA9F3" alt="Open to opportunities"/>
+<img src="https://img.shields.io/badge/Fuelled_by-Curiosity-0A3323?style=for-the-badge&labelColor=0A3323&color=D3968C" alt="Fuelled by curiosity"/>
+<img src="https://img.shields.io/badge/Vibe-Lotus_×_Cyberpunk-0A3323?style=for-the-badge&labelColor=0A3323&color=7997E6" alt="Vibe"/>
+
+</div>
 
 <div align="center">
 
@@ -69,13 +74,13 @@ Visual storytelling, thoughtful interfaces, meaningful UX.
 <tr>
 <td width="50%" valign="top">
 
-**🧠 Miora**
+**Miora:**
 AI journaling & emotion analysis, with an in-app assistant (Solvia).
 
 </td>
 <td width="50%" valign="top">
 
-**🎯 MindStride**
+**MindStride:**
 Study & productivity pattern tracker with a Chrome extension.
 
 </td>
@@ -83,13 +88,13 @@ Study & productivity pattern tracker with a Chrome extension.
 <tr>
 <td valign="top">
 
-**🐛 CritiQ**
+**CritiQ:**
 ML bug-risk predictor built from Git history.
 
 </td>
 <td valign="top">
 
-**⛰️ RockShield**
+**RockShield:**
 AI-based rockfall prediction & alert system for open-pit mines.
 
 </td>
