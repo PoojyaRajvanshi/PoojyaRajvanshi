@@ -1,0 +1,43 @@
+name: Grow My Contribution Garden
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/garden.yml"
+      - ".github/scripts/garden.py"
+  schedule:
+    - cron: "30 18 * * *" # 00:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-garden
+  cancel-in-progress: false
+
+jobs:
+  grow-garden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate garden
+        env:
+          CONTRIBUTION_TOKEN: ${{ secrets.CONTRIBUTION_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/garden.py
+
+      - name: Commit garden
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-garden.svg
+          git diff --cached --quiet || git commit -m "🌱 Update contribution garden"
+          git pull --rebase
+          git push
