@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 180" width="100%" role="img" aria-label="A Note Before You Leave">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A3323"/>
+      <stop offset="100%" stop-color="#051A12"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="1000" height="180" rx="18"/>
+    </clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .mono { font-family: 'Courier New', Courier, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1000" height="180" fill="url(#fbg)"/>
+
+    <g transform="translate(88, 62)">
+      <path d="M14 -18 A20 20 0 1 0 14 18 A15 15 0 1 1 14 -18 Z" fill="#CAA9F3" opacity="0.85"/>
+      <circle cx="28" cy="-14" r="1.5" fill="#F7F4D5"/>
+      <circle cx="42" cy="6" r="1.1" fill="#F7F4D5" opacity="0.8"/>
+    </g>
+
+    <g transform="translate(912, 128)" opacity="0.85">
+      <ellipse cx="-14" cy="-6" rx="4.5" ry="11" transform="rotate(-44 -14 -6)" fill="#B37AD4" opacity="0.75"/>
+      <ellipse cx="14" cy="-6" rx="4.5" ry="11" transform="rotate(44 14 -6)" fill="#B37AD4" opacity="0.75"/>
+      <ellipse cx="-7" cy="-8" rx="4.5" ry="13" transform="rotate(-20 -7 -8)" fill="#CAA9F3" opacity="0.9"/>
+      <ellipse cx="7" cy="-8" rx="4.5" ry="13" transform="rotate(20 7 -8)" fill="#CAA9F3" opacity="0.9"/>
+      <ellipse cx="0" cy="-10" rx="4.5" ry="14" fill="#F7F4D5" opacity="0.95"/>
+      <path d="M-26 6 Q0 12 26 6" fill="none" stroke="#839958" stroke-width="1.3"/>
+    </g>
+
+    <text x="500" y="68" text-anchor="middle" class="serif" font-style="italic" font-size="23" fill="#F7F4D5">
+      “Every good system begins as a quiet question.”
+    </text>
+    <text x="500" y="102" text-anchor="middle" class="mono" font-size="11.5" fill="#A8BC7C" letter-spacing="1">
+      CRAFTED WITH PATIENCE BY POOJYA RAJVANSHI · DELHI NCR
+    </text>
+    <text x="500" y="132" text-anchor="middle" class="serif" font-size="13" fill="#D3968C">
+      Until the next bloom — may your builds be clean and your curiosity stay restless.
+    </text>
+
+    <rect x="0.75" y="0.75" width="998.5" height="178.5" rx="18" fill="none" stroke="#CAA9F3" stroke-opacity="0.24" stroke-width="1.2"/>
+  </g>
+</svg>
