@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 480" width="100%" role="img" aria-label="Miora — Emotional Well-being &amp; Self-Reflection Platform">
+  <defs>
+    <linearGradient id="mBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#072419"/>
+      <stop offset="100%" stop-color="#0D3B29"/>
+    </linearGradient>
+    <radialGradient id="mGlow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#CAA9F3" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0A3323" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .mono { font-family: 'Courier New', Courier, monospace; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="412" height="472" rx="14" fill="#F7F4D5"/>
+  <rect x="4" y="4" width="412" height="472" rx="14" fill="none" stroke="#CAA9F3" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <rect x="24" y="24" width="372" height="328" rx="8" fill="url(#mBg)"/>
+  <circle cx="210" cy="178" r="145" fill="url(#mGlow)"/>
+
+  <text x="40" y="48" class="mono" font-size="10" fill="#A8BC7C" letter-spacing="1.5">SPECIMEN 01 · JOURNALING</text>
+
+  <g transform="translate(210, 178)">
+    <rect x="-78" y="-66" width="156" height="122" rx="10" fill="#061D14" stroke="#CAA9F3" stroke-opacity="0.4" stroke-width="1.2"/>
+    <line x1="0" y1="-58" x2="0" y2="48" stroke="#839958" stroke-opacity="0.35" stroke-width="1"/>
+    <line x1="-60" y1="-34" x2="-14" y2="-34" stroke="#F7F4D5" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+    <line x1="-60" y1="-18" x2="-20" y2="-18" stroke="#CAA9F3" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+    <line x1="-60" y1="-2" x2="-16" y2="-2" stroke="#F7F4D5" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round"/>
+    <line x1="-60" y1="14" x2="-28" y2="14" stroke="#D3968C" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(38, -6)">
+      <ellipse cx="-10" cy="2" rx="4" ry="10" transform="rotate(-35 -10 2)" fill="#B37AD4" opacity="0.8"/>
+      <ellipse cx="10" cy="2" rx="4" ry="10" transform="rotate(35 10 2)" fill="#B37AD4" opacity="0.8"/>
+      <ellipse cx="0" cy="-2" rx="4.5" ry="13" fill="#CAA9F3" opacity="0.95"/>
+      <circle cx="0" cy="6" r="2" fill="#F7F4D5"/>
+    </g>
+    <text x="0" y="76" text-anchor="middle" class="serif" font-style="italic" font-size="14" fill="#EAE4C0">
+      “A little space to feel.”
+    </text>
+  </g>
+
+  <text x="26" y="388" class="serif" font-size="24" fill="#0A3323">Miora</text>
+  <text x="26" y="412" class="serif" font-style="italic" font-size="13" fill="#105666">
+    Emotional well-being &amp; self-reflection platform
+  </text>
+  <text x="26" y="446" class="mono" font-size="10.5" fill="#4A6355">
+    HTML · CSS · JS · Python · Flask · scikit-learn
+  </text>
+</svg>
