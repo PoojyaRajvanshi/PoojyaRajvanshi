@@ -1,6 +1,8 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=P00JYA.EXE&fontSize=65&color=0:0B1020,50:202C55,100:7C83FD&fontColor=E5E9F5&stroke=7C83FD&strokeWidth=1&animation=fadeIn&desc=BUILDING%20BEYOND%20THE%20OBVIOUS&descAlignY=75&descSize=15" width="100%" alt="P00JYA.EXE — Building Beyond the Obvious"/>
+<div align="center">
+  <img src="./assets/header.svg" width="100%" alt="P00JYA.EXE — Animated developer identity"/>
+</div>
+
 
 # POOJYA RAJVANSHI
 
