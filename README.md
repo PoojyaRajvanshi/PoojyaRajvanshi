@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="P00JYA.EXE — Animated developer identity"/>
+  <img src="assets/header.svg" width="100%" alt="P00JYA.EXE — Animated developer identity"/>
 </div>
 
 
