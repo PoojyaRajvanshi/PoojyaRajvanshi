@@ -1,150 +1,96 @@
  <div align="center">
 
-<img src="assets/lotus-pond.gif" width="100%" alt="An enchanted moonlit lotus pond with glowing fireflies" />
+# POOJYA RAJVANSHI
+
+### Computer Science Undergraduate | Developer | AI/ML Enthusiast
+
+Building, experimenting and turning ideas into technology.
 
 <br/>
 
-# ✿ POOJYA RAJVANSHI ✿
-
-### `developer` · `designer` · `curious mind`
-
-*Somewhere between logic, imagination and a little bit of magic.*
-
-[Portfolio](https://poojya-rajvanshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/poojya-rajvanshi/) · [Email](mailto:rajvanshipoojya@gmail.com)
-
-<br/>
-
-✧ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ✧
+[Portfolio](https://poojya-rajvanshi.vercel.app/) &nbsp; · &nbsp;
+[LinkedIn](https://www.linkedin.com/in/poojya-rajvanshi/) &nbsp; · &nbsp;
+[Email](mailto:rajvanshipoojya@gmail.com)
 
 </div>
 
-## 01 — The Gardener
+---
 
-Hello! I'm **Poojya Rajvanshi**, a Computer Science undergraduate graduating in 2027, based in Delhi NCR.
+## `01` — About Me
 
-I'm drawn to the space where software engineering, artificial intelligence and thoughtful design meet.
+I'm **Poojya Rajvanshi**, a Computer Science undergraduate graduating in 2027, based in Delhi NCR.
 
-I enjoy turning curious questions into practical projects, experimenting with new technologies and creating digital experiences that are both functional and meaningful.
+I'm interested in building meaningful digital products at the intersection of software development, artificial intelligence and problem-solving.
 
-I believe the best things are built through curiosity, consistency and a willingness to keep learning.
+- Exploring frontend and full-stack development.
+- Learning AI, machine learning and data-driven technologies.
+- Interested in clean interfaces and user-centered design.
+- Building projects while continuously strengthening my technical foundations.
 
-## 02 — Currently Growing
+---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## `02` — Technical Interests
 
-🌱 **Software & Web Development**
+| Domain | Areas |
+|---|---|
+| Development | Python, JavaScript, HTML, CSS |
+| AI & ML | Machine Learning, Artificial Intelligence |
+| Computer Science | Data Structures, Algorithms, Problem Solving |
+| Design | UI/UX, Responsive Design, Product Thinking |
+| Tools | Git, GitHub, VS Code |
 
-Exploring frontend development and building responsive, user-friendly digital experiences.
+---
 
-</td>
-<td width="50%" valign="top">
+## `03` — Featured Project
 
-🌸 **Artificial Intelligence & ML**
+### Miora — Your Digital Journal
 
-Learning applied AI and machine learning through practical experimentation.
+A digital journaling and emotional well-being platform.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+A project exploring the intersection of thoughtful digital experiences, personal reflection and technology.
 
-🍃 **Data & Problem Solving**
+[Explore Miora →](https://github.com/PoojyaRajvanshi/Miora---your-digital-journal)
 
-Working with data, analytical thinking and structured problem-solving.
+---
 
-</td>
-<td width="50%" valign="top">
-
-✨ **Design & Creativity**
-
-Interested in human-centered design, visual storytelling and thoughtful UX.
-
-</td>
-</tr>
-</table>
-
-## 03 — The Greenhouse
+## `04` — GitHub Activity
 
 <div align="center">
 
-*Things I'm cultivating, one experiment at a time.*
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PoojyaRajvanshi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
 
-</div>
-
-| Garden bed | Growing interests |
-|:---|:---|
-| 🌿 Development | Python, JavaScript, HTML, CSS |
-| 🪷 Intelligence | AI, Machine Learning |
-| 🌱 Foundations | Data Structures, Algorithms, Problem Solving |
-| 🦋 Design | UI/UX, Product Thinking |
-
-## 04 — My Digital Garden
-
-<div align="center">
-
-### 🌸 A little garden of contributions
-
-*Every contribution leaves a little trace of growth.*
-
-<img src="assets/contribution-garden.svg" width="100%" alt="Personalized GitHub contribution garden showing flowers and plants growing with contributions" />
-
-</div>
-
-**The garden legend**
-
-| Contributions per day | Garden element |
-|:---:|:---:|
-| 0 | Empty |
-| 1–2 | 🌿 |
-| 3 | 🪴 |
-| 4–5 | 🌸 |
-
-<sub>Maximum growth level: 5. Updated automatically through GitHub Actions.</sub>
-
-## 05 — The Curiosity Cabinet
-
-A few things I believe in:
-
-- ✧ Build things before waiting until you know everything.
-- ✧ Learn by experimenting, not just consuming tutorials.
-- ✧ Good design makes technology feel more human.
-- ✧ Small consistent efforts create meaningful progress.
-- ✧ Stay curious. Stay creative. Keep growing.
-
-## 06 — Little Things That Make Me
-
-<details>
-<summary>🌙 Open my little notebook</summary>
-
-- I enjoy the intersection of technology and creativity.
-- I love whimsical aesthetics, botanical themes and imaginative interfaces.
-- I find joy in turning ideas into something tangible.
-- I'm always looking for something new to learn or build.
-
-</details>
-
-## 07 — Leave a Little Spark
-
-<div align="center">
-
-Whether it's an interesting idea, a collaboration or simply a hello, my inbox is open.
-
-<br/>
-
-<a href="mailto:rajvanshipoojya@gmail.com">
-<img src="https://img.shields.io/badge/LET'S%20CONNECT-D3968C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/>
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PoojyaRajvanshi&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
 <br/><br/>
 
-✿ ─────── ⋆｡°✩°｡⋆ ─────── ✿
+<img width="95%" src="https://streak-stats.demolab.com?user=PoojyaRajvanshi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
-**Thanks for wandering through my little corner of the internet.**
+</div>
 
-*Keep creating. Keep exploring. Keep growing.*
+---
 
-🌷
+## `05` — Current Focus
+
+- Strengthening programming fundamentals.
+- Building practical software projects.
+- Exploring applied AI and machine learning.
+- Improving problem-solving and development skills.
+- Learning through experimentation and implementation.
+
+---
+
+## `06` — Connect
+
+<div align="center">
+
+**Interested in technology, collaboration or exchanging ideas? Let's connect.**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7AA2F7?style=for-the-badge)](https://poojya-rajvanshi.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7AA2F7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/poojya-rajvanshi/)
+[![Email](https://img.shields.io/badge/Email-Contact-7AA2F7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajvanshipoojya@gmail.com)
+
+<br/>
+
+*Always learning. Always building. Always evolving.*
 
 </div>
