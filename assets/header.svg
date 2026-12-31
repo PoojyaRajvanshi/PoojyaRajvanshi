@@ -1,0 +1,87 @@
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#173329" stroke-width=".6"/>
+    </pattern>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="300" rx="8" fill="#080d0b"/>
+  <rect width="1000" height="300" fill="url(#grid)" opacity=".55"/>
+
+  <!-- Interface frame -->
+  <rect x="18" y="18" width="964" height="264" rx="5"
+        fill="none" stroke="#24523a" stroke-width="1"/>
+
+  <path d="M18 54H982" stroke="#24523a"/>
+  <circle cx="40" cy="36" r="4" fill="#4ade80"/>
+  <circle cx="56" cy="36" r="4" fill="#a3a3a3"/>
+  <circle cx="72" cy="36" r="4" fill="#a3a3a3"/>
+
+  <g font-family="monospace" font-size="11" fill="#6b9b7d">
+    <text x="94" y="40">P00JYA.EXE / IDENTITY_INTERFACE</text>
+    <text x="950" y="40" text-anchor="end">BUILD 2026.01</text>
+  </g>
+
+  <!-- Terminal content -->
+  <g font-family="monospace">
+    <text x="65" y="91" font-size="12" fill="#4ade80">ROOT@P00JYA:~$ ./initialize.sh</text>
+    <text x="65" y="116" font-size="12" fill="#729b80">[ OK ] Loading developer profile</text>
+    <text x="65" y="139" font-size="12" fill="#729b80">[ OK ] Connecting ideas to execution</text>
+    <text x="65" y="162" font-size="12" fill="#729b80">[ OK ] Exploring intelligent systems</text>
+
+    <text x="65" y="218" font-size="43" font-weight="bold"
+          letter-spacing="2" fill="#d1fae5" filter="url(#glow)">
+      P00JYA.EXE
+    </text>
+
+    <rect x="65" y="232" width="9" height="18" fill="#4ade80">
+      <animate attributeName="opacity"
+               values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="88" y="246" font-size="12" fill="#4ade80">
+      BUILDING / LEARNING / EXPERIMENTING
+    </text>
+  </g>
+
+  <!-- Right-side system monitor -->
+  <g font-family="monospace" font-size="11">
+    <text x="780" y="91" fill="#4ade80">SYSTEM STATUS</text>
+    <text x="780" y="115" fill="#729b80">CORE ........ ONLINE</text>
+    <text x="780" y="137" fill="#729b80">NETWORK .... ACTIVE</text>
+    <text x="780" y="159" fill="#729b80">CREATIVITY .. RUNNING</text>
+
+    <path d="M780 180H930" stroke="#24523a"/>
+    <text x="780" y="201" fill="#4ade80">SIGNAL FLOW</text>
+  </g>
+
+  <!-- Animated signal -->
+  <path d="M780 220H930" stroke="#24523a" stroke-width="1"/>
+  <circle cy="220" r="3" fill="#4ade80" filter="url(#glow)">
+    <animate attributeName="cx" values="780;930;780"
+             dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="220" r="2" fill="#86efac">
+    <animate attributeName="cx" values="780;930;780"
+             dur="3s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Scanning line -->
+  <rect x="18" y="55" width="964" height="1"
+        fill="#4ade80" opacity=".22">
+    <animate attributeName="y" values="55;280;55"
+             dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="65" y="270" font-family="monospace"
+        font-size="10" fill="#426b50">
+    NO SHORTCUTS. JUST SYSTEMS, CURIOSITY &amp; CONSISTENT EXECUTION.
+  </text>
+</svg>
+```
