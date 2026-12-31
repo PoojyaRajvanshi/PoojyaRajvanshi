@@ -1,115 +1,150 @@
-<div align="center">
+ <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · poojyarajvanshi</sub></p>
-<h1>Poojya Rajvanshi</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Delhi NCR</sub></p>
-<p><a href="https://github.com/poojyarajvanshi">GitHub</a> &nbsp;·&nbsp; <a href="https://poojya-rajvanshi.vercel.app/">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/168299761?u=7266b26530b207a61d3152934a6075c9ef2f66c9&amp;v=4" width="180" alt="Poojya Rajvanshi GitHub avatar" />
-</td>
-</tr>
-</table>
+<img src="assets/lotus-pond.gif" width="100%" alt="An enchanted moonlit lotus pond with glowing fireflies" />
+
+<br/>
+
+# ✿ POOJYA RAJVANSHI ✿
+
+### `developer` · `designer` · `curious mind`
+
+*Somewhere between logic, imagination and a little bit of magic.*
+
+[Portfolio](https://poojya-rajvanshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/poojya-rajvanshi/) · [Email](mailto:rajvanshipoojya@gmail.com)
+
+<br/>
+
+✧ ─────────────── ⋆｡°✩°｡⋆ ─────────────── ✧
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+## 01 — The Gardener
 
-<table width="100%">
+Hello! I'm **Poojya Rajvanshi**, a Computer Science undergraduate graduating in 2027, based in Delhi NCR.
+
+I'm drawn to the space where software engineering, artificial intelligence and thoughtful design meet.
+
+I enjoy turning curious questions into practical projects, experimenting with new technologies and creating digital experiences that are both functional and meaningful.
+
+I believe the best things are built through curiosity, consistency and a willingness to keep learning.
+
+## 02 — Currently Growing
+
+<table>
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · HTML · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>9 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>82 contributions · 26 active days</p></td>
-</tr>
-</table>
+<td width="50%" valign="top">
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+🌱 **Software & Web Development**
 
-<h2>Proof at a glance</h2>
+Exploring frontend development and building responsive, user-friendly digital experiences.
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>9</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>82</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=poojyarajvanshi"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=poojyarajvanshi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168299761%3Fu%3D7266b26530b207a61d3152934a6075c9ef2f66c9%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=poojyarajvanshi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168299761%3Fu%3D7266b26530b207a61d3152934a6075c9ef2f66c9%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Poojya Rajvanshi GitHub proof metrics" />
-</picture></a>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=poojyarajvanshi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168299761%3Fu%3D7266b26530b207a61d3152934a6075c9ef2f66c9%26v%3D4&repos=poojyarajvanshi%2Fbug-risk-predictor%2Cpoojyarajvanshi%2FRockShield-AI%2Cpoojyarajvanshi%2Fhydrosense%2Cpoojyarajvanshi%2Fsih&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=poojyarajvanshi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168299761%3Fu%3D7266b26530b207a61d3152934a6075c9ef2f66c9%26v%3D4&repos=poojyarajvanshi%2Fbug-risk-predictor%2Cpoojyarajvanshi%2FRockShield-AI%2Cpoojyarajvanshi%2Fhydrosense%2Cpoojyarajvanshi%2Fsih&v=recruiter-projects-1&mode=dark" width="100%" alt="Poojya Rajvanshi selected projects" />
-</picture>
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/PoojyaRajvanshi/bug-risk-predictor">bug-risk-predictor</a></h3>
-<p>A selected public project.</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/PoojyaRajvanshi/bug-risk-predictor">Read the repository →</a></p>
+<td width="50%" valign="top">
+
+🌸 **Artificial Intelligence & ML**
+
+Learning applied AI and machine learning through practical experimentation.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+🍃 **Data & Problem Solving**
+
+Working with data, analytical thinking and structured problem-solving.
+
+</td>
+<td width="50%" valign="top">
+
+✨ **Design & Creativity**
+
+Interested in human-centered design, visual storytelling and thoughtful UX.
+
 </td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/PoojyaRajvanshi/RockShield-AI">RockShield-AI</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/mukulpythondev/hydrosense">hydrosense</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/mukulpythondev/sih">sih</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
+## 03 — The Greenhouse
 
-<h2>Technical toolkit</h2>
+<div align="center">
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=poojyarajvanshi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168299761%3Fu%3D7266b26530b207a61d3152934a6075c9ef2f66c9%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=poojyarajvanshi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168299761%3Fu%3D7266b26530b207a61d3152934a6075c9ef2f66c9%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Poojya Rajvanshi technology stack" />
-</picture>
-</p>
+*Things I'm cultivating, one experiment at a time.*
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>47% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>31% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>9% of public code</sub></td>
-<td width="20%" align="center"><strong>Shell</strong><br /><sub>2% of public code</sub></td>
-</tr>
-</table>
+</div>
 
-<h2>Consistency signal</h2>
+| Garden bed | Growing interests |
+|:---|:---|
+| 🌿 Development | Python, JavaScript, HTML, CSS |
+| 🪷 Intelligence | AI, Machine Learning |
+| 🌱 Foundations | Data Structures, Algorithms, Problem Solving |
+| 🦋 Design | UI/UX, Product Thinking |
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=poojyarajvanshi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168299761%3Fu%3D7266b26530b207a61d3152934a6075c9ef2f66c9%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=poojyarajvanshi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168299761%3Fu%3D7266b26530b207a61d3152934a6075c9ef2f66c9%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Poojya Rajvanshi contribution activity" />
-</picture>
-</p>
+## 04 — My Digital Garden
 
-<hr />
+<div align="center">
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/poojyarajvanshi">GitHub</a><br /><a href="https://poojya-rajvanshi.vercel.app/">Website</a></td>
-</tr>
-</table>
+### 🌸 A little garden of contributions
 
-<p align="center"><sub>Poojya Rajvanshi · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=poojyarajvanshi">GitSkins</a></sub></p>
+*Every contribution leaves a little trace of growth.*
+
+<img src="assets/contribution-garden.svg" width="100%" alt="Personalized GitHub contribution garden showing flowers and plants growing with contributions" />
+
+</div>
+
+**The garden legend**
+
+| Contributions per day | Garden element |
+|:---:|:---:|
+| 0 | Empty |
+| 1–2 | 🌿 |
+| 3 | 🪴 |
+| 4–5 | 🌸 |
+
+<sub>Maximum growth level: 5. Updated automatically through GitHub Actions.</sub>
+
+## 05 — The Curiosity Cabinet
+
+A few things I believe in:
+
+- ✧ Build things before waiting until you know everything.
+- ✧ Learn by experimenting, not just consuming tutorials.
+- ✧ Good design makes technology feel more human.
+- ✧ Small consistent efforts create meaningful progress.
+- ✧ Stay curious. Stay creative. Keep growing.
+
+## 06 — Little Things That Make Me
+
+<details>
+<summary>🌙 Open my little notebook</summary>
+
+- I enjoy the intersection of technology and creativity.
+- I love whimsical aesthetics, botanical themes and imaginative interfaces.
+- I find joy in turning ideas into something tangible.
+- I'm always looking for something new to learn or build.
+
+</details>
+
+## 07 — Leave a Little Spark
+
+<div align="center">
+
+Whether it's an interesting idea, a collaboration or simply a hello, my inbox is open.
+
+<br/>
+
+<a href="mailto:rajvanshipoojya@gmail.com">
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-D3968C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/>
+</a>
+
+<br/><br/>
+
+✿ ─────── ⋆｡°✩°｡⋆ ─────── ✿
+
+**Thanks for wandering through my little corner of the internet.**
+
+*Keep creating. Keep exploring. Keep growing.*
+
+🌷
+
+</div>
